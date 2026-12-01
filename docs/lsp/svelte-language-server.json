@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-11-30T14:44:17.183Z",
+  "updatedAt": "2026-12-01T22:04:38.734Z",
   "packageName": "svelte-language-server",
-  "latest": "0.18.6",
+  "latest": "0.18.8",
   "versions": [
+    {
+      "version": "0.18.8",
+      "publishedAt": "2026-11-30T21:50:54.165Z"
+    },
+    {
+      "version": "0.18.7",
+      "publishedAt": "2026-11-30T20:50:39.765Z"
+    },
     {
       "version": "0.18.6",
       "publishedAt": "2026-11-01T18:03:31.619Z"
@@ -194,14 +202,6 @@
     {
       "version": "0.16.6",
       "publishedAt": "2024-03-19T11:04:00.867Z"
-    },
-    {
-      "version": "0.16.5",
-      "publishedAt": "2024-02-28T22:33:18.641Z"
-    },
-    {
-      "version": "0.16.4",
-      "publishedAt": "2024-02-27T16:34:02.581Z"
     }
   ]
 }
