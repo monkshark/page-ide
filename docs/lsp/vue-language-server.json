@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-04T04:54:17.642Z",
+  "updatedAt": "2026-12-05T12:48:11.834Z",
   "packageName": "@vue/language-server",
-  "latest": "3.3.14",
+  "latest": "3.4.0",
   "versions": [
+    {
+      "version": "3.4.0",
+      "publishedAt": "2026-12-05T03:54:57.603Z"
+    },
+    {
+      "version": "4.0.0-alpha.8",
+      "publishedAt": "2026-12-04T20:31:24.520Z"
+    },
     {
       "version": "4.0.0-alpha.7",
       "publishedAt": "2026-12-02T02:40:58.366Z"
@@ -194,14 +202,6 @@
     {
       "version": "3.0.7",
       "publishedAt": "2025-09-12T07:45:07.928Z"
-    },
-    {
-      "version": "3.0.7-alpha.1",
-      "publishedAt": "2025-09-04T10:20:19.572Z"
-    },
-    {
-      "version": "3.0.7-alpha.0",
-      "publishedAt": "2025-09-04T10:06:18.183Z"
     }
   ]
 }

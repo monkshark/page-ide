@@ -1,8 +1,12 @@
 {
-  "updatedAt": "2026-12-04T04:54:17.406Z",
+  "updatedAt": "2026-12-05T12:48:11.636Z",
   "packageName": "yaml-language-server",
   "latest": "2.0.0",
   "versions": [
+    {
+      "version": "2.1.1-dc68f67.0",
+      "publishedAt": "2026-12-04T21:55:22.290Z"
+    },
     {
       "version": "2.1.1-bf8ebb5.0",
       "publishedAt": "2026-11-11T16:01:45.743Z"
@@ -198,10 +202,6 @@
     {
       "version": "1.25.1-aee4e21.0",
       "publishedAt": "2026-07-17T17:53:48.065Z"
-    },
-    {
-      "version": "1.25.1-b842d99.0",
-      "publishedAt": "2026-07-14T18:40:18.628Z"
     }
   ]
 }
