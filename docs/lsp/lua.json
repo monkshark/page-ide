@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-12T18:39:57.609Z",
+  "updatedAt": "2026-12-13T18:08:05.941Z",
   "owner": "LuaLS",
   "repo": "lua-language-server",
   "releases": [
+    {
+      "tag": "3.19.4",
+      "publishedAt": "2026-12-13T09:34:53Z"
+    },
+    {
+      "tag": "3.19.3",
+      "publishedAt": "2026-12-13T08:37:44Z"
+    },
     {
       "tag": "3.19.2",
       "publishedAt": "2026-10-13T04:12:15Z"
@@ -194,14 +202,6 @@
     {
       "tag": "3.6.23",
       "publishedAt": "2023-07-07T03:45:43Z"
-    },
-    {
-      "tag": "3.6.22",
-      "publishedAt": "2023-06-14T07:40:12Z"
-    },
-    {
-      "tag": "3.6.21",
-      "publishedAt": "2023-05-24T10:04:52Z"
     }
   ]
 }
