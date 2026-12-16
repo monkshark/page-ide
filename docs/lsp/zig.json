@@ -1,8 +1,12 @@
 {
-  "updatedAt": "2026-12-15T23:33:27.020Z",
+  "updatedAt": "2026-12-16T14:41:01.140Z",
   "owner": "zigtools",
   "repo": "zls",
   "releases": [
+    {
+      "tag": "0.17.1",
+      "publishedAt": "2026-12-15T23:47:07Z"
+    },
     {
       "tag": "0.17.0",
       "publishedAt": "2026-10-19T23:00:55Z"
