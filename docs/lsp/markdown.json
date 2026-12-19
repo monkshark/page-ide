@@ -1,8 +1,12 @@
 {
-  "updatedAt": "2026-12-18T09:54:51.555Z",
+  "updatedAt": "2026-12-19T09:29:40.027Z",
   "owner": "artempyanykh",
   "repo": "marksman",
   "releases": [
+    {
+      "tag": "2026-12-18",
+      "publishedAt": "2026-12-19T00:02:01Z"
+    },
     {
       "tag": "2026-02-08",
       "publishedAt": "2026-02-08T21:36:01Z"
@@ -198,10 +202,6 @@
     {
       "tag": "2022-05-06",
       "publishedAt": "2022-05-06T12:33:51Z"
-    },
-    {
-      "tag": "2022-05-05",
-      "publishedAt": "2022-05-05T20:42:07Z"
     }
   ]
 }
