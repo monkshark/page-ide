@@ -1,8 +1,12 @@
 {
-  "updatedAt": "2026-12-30T11:27:17.466Z",
+  "updatedAt": "2026-12-31T11:46:22.173Z",
   "packageName": "@vue/language-server",
   "latest": "3.4.5",
   "versions": [
+    {
+      "version": "4.0.0-alpha.21",
+      "publishedAt": "2026-12-30T15:31:24.691Z"
+    },
     {
       "version": "4.0.0-alpha.20",
       "publishedAt": "2026-12-26T18:32:07.966Z"
@@ -198,10 +202,6 @@
     {
       "version": "3.2.5",
       "publishedAt": "2026-02-21T05:05:27.442Z"
-    },
-    {
-      "version": "3.2.4",
-      "publishedAt": "2026-01-26T03:48:59.605Z"
     }
   ]
 }
