@@ -1,8 +1,12 @@
 {
-  "updatedAt": "2026-12-30T11:00:40.429Z",
+  "updatedAt": "2026-12-31T11:22:07.256Z",
   "owner": "LuaLS",
   "repo": "lua-language-server",
   "releases": [
+    {
+      "tag": "4.0.9-preview",
+      "publishedAt": "2026-12-30T17:45:51Z"
+    },
     {
       "tag": "3.19.4",
       "publishedAt": "2026-12-13T09:34:53Z"
@@ -198,10 +202,6 @@
     {
       "tag": "3.6.24",
       "publishedAt": "2023-07-21T10:11:14Z"
-    },
-    {
-      "tag": "3.6.23",
-      "publishedAt": "2023-07-07T03:45:43Z"
     }
   ]
 }
