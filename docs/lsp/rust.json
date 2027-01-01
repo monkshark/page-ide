@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T11:22:06.255Z",
+  "updatedAt": "2027-01-01T11:35:00.125Z",
   "owner": "rust-lang",
   "repo": "rust-analyzer",
   "releases": [
     {
       "tag": "nightly",
-      "publishedAt": "2026-12-31T00:45:17Z"
+      "publishedAt": "2027-01-01T00:48:14Z"
     },
     {
       "tag": "2026-12-28",
